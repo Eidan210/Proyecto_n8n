@@ -1,16 +1,35 @@
-# Preselección Inteligente de Candidatos
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Preselección de candidatos" width="100%"/>
+</a>
+
+<br/>
+
+![n8n](https://img.shields.io/badge/n8n-workflow-BE185D?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-BE185D?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-datos-BE185D?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-avisos-BE185D?style=for-the-badge&logo=gmail&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-bot_RR._HH.-BE185D?style=for-the-badge&logo=telegram&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-BE185D?style=for-the-badge&logo=javascript&logoColor=white)
+
+**Automatiza la primera criba de un proceso de selección.**<br/>
+Gemini evalúa la hoja de vida y n8n avisa al equipo de RR. HH.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Sistema que automatiza la primera criba de un proceso de selección. El candidato se postula desde un portal web con su hoja de vida en PDF; un flujo de **n8n** la hace evaluar con **Google Gemini** contra los requisitos de la vacante, guarda el resultado en **Google Sheets** y avisa por **Gmail** y **Telegram**. La decisión final siempre la toma una persona de RR. HH.
-
-![n8n](https://img.shields.io/badge/n8n-workflow-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-datos-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Gmail](https://img.shields.io/badge/Gmail-avisos-EA4335?style=flat-square&logo=gmail&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram-bot_RR._HH.-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/Proyecto_n8n?style=flat-square&label=último%20commit)
 
 ![Dashboard de RR. HH. con candidatos evaluados](docs/dashboard-rrhh.webp)
 
@@ -172,6 +191,7 @@ Proyecto_n8n/
 - **Integrar frontend y automatización:** `fetch` contra webhooks, CORS, estados de carga y mensajes de error que explican qué revisar.
 - **Cuidar la equidad del proceso:** el prompt excluye explícitamente las características personales protegidas.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
