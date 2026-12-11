@@ -33,6 +33,8 @@ Sistema que automatiza la primera criba de un proceso de selección. El candidat
 
 ![Dashboard de RR. HH. con candidatos evaluados](docs/dashboard-rrhh.webp)
 
+<img src="docs/assets/flow.svg" alt="Portal, validación en n8n, evaluación con Gemini, clasificación y avisos" width="100%"/>
+
 ## El problema
 
 Cuando una empresa abre una vacante, Recursos Humanos recibe decenas o cientos de hojas de vida en PDF. Revisarlas a mano toma días y lo que el candidato escribe en el formulario no siempre coincide con su CV. Hace falta una primera evaluación rápida, objetiva y trazable que no quite al reclutador la última palabra.
@@ -50,6 +52,11 @@ Cuando una empresa abre una vacante, Recursos Humanos recibe decenas o cientos d
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Postulación, evaluación con IA, avisos y gestión desde Telegram" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Postulación con PDF:** formulario con arrastrar y soltar, validación de tipo de archivo y consentimiento de tratamiento de datos. Las vacantes del desplegable se leen en vivo de Google Sheets.
 - **Validación y anti-duplicados:** n8n comprueba los 6 campos obligatorios, el consentimiento, que llegue el PDF y un token de seguridad. Si algo falla, o si el mismo correo ya aplicó a la misma vacante, detiene la ejecución con un mensaje explicativo.
 - **Evaluación con IA:** Gemini devuelve un JSON estricto (experiencia, habilidades, nivel educativo, compatibilidad, resumen, preguntas de entrevista y observaciones), que un nodo de código limpia y valida.
@@ -61,6 +68,8 @@ Cuando una empresa abre una vacante, Recursos Humanos recibe decenas o cientos d
 - **Dashboard de RR. HH.:** 5 indicadores (total, score promedio, analizados, aceptados, rechazados), filtros por vacante y estado, y búsqueda por nombre o ID.
 - **Gestión de vacantes:** alta de vacantes con código generado automáticamente, y listado de las existentes.
 - **Bot de Telegram con IA (*human-in-the-loop*):** un agente con memoria de conversación responde a `/pendientes`, `/candidato <ID>` o a lenguaje natural ("pasa a … a Contratado"). Consulta candidatos con una herramienta de solo lectura y, por instrucción del prompt, solo modifica la columna `Revision_RRHH`. También puede gestionar vacantes.
+
+</details>
 
 ## Evidencias
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 222" width="1000" height="222" role="img" aria-labelledby="t d">
+  <title id="t">Lo que automatiza</title>
+  <desc id="d">Postulación, evaluación con IA, avisos y gestión desde Telegram</desc>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .card { fill: #ffffff; stroke: #d1d5db; }
+    .name { fill: #111827; font-size: 22px; font-weight: 700; }
+    .item { fill: #4b5563; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #30363d; }
+      .name { fill: #f0f6fc; }
+      .item { fill: #9ca3af; }
+    }
+  </style>
+  <g transform="translate(4 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#be185d"/>
+    <circle cx="44" cy="62" r="22" fill="#be185d"/>
+    <path d="M35 50 H49 L54 55 V75 H35 Z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M39 61 H50 M39 67 H50" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <text class="name" x="76" y="70">Postulación</text>
+    <g class="item">
+      <text x="24" y="120">Formulario con PDF</text>
+      <text x="24" y="148">vacantes desde Sheets</text>
+      <text x="24" y="176">valida y evita duplicados</text>
+    </g>
+  </g>
+  <g transform="translate(256 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#7c3aed"/>
+    <circle cx="44" cy="62" r="22" fill="#7c3aed"/>
+    <path d="M44 48 L47 59 L58 62 L47 65 L44 76 L41 65 L30 62 L41 59 Z" fill="#fff"/>
+    <text class="name" x="76" y="70">IA</text>
+    <g class="item">
+      <text x="24" y="120">Gemini evalúa la hoja</text>
+      <text x="24" y="148">contra la vacante</text>
+      <text x="24" y="176">devuelve un JSON estricto</text>
+    </g>
+  </g>
+  <g transform="translate(508 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#d97706"/>
+    <circle cx="44" cy="62" r="22" fill="#d97706"/>
+    <path d="M47 48 L35 65 H44 L41 76 L53 59 H44 Z" fill="#fff"/>
+    <text class="name" x="76" y="70">Avisos</text>
+    <g class="item">
+      <text x="24" y="120">Ticket por candidato</text>
+      <text x="24" y="148">correo y reporte a RR. HH.</text>
+      <text x="24" y="176">alerta por Telegram</text>
+    </g>
+  </g>
+  <g transform="translate(760 4)">
+    <rect class="card" width="232" height="206" rx="14"/>
+    <path d="M14 0 H218 A14 14 0 0 1 232 14 V18 H0 V14 A14 14 0 0 1 14 0 Z" fill="#2563eb"/>
+    <circle cx="44" cy="62" r="22" fill="#2563eb"/>
+    <g fill="#fff"><rect x="33" y="62" width="6" height="12" rx="1.5"/><rect x="41" y="54" width="6" height="20" rx="1.5"/><rect x="49" y="58" width="6" height="16" rx="1.5"/></g>
+    <text class="name" x="76" y="70">Gestión</text>
+    <g class="item">
+      <text x="24" y="120">Dashboard con filtros</text>
+      <text x="24" y="148">alta de vacantes</text>
+      <text x="24" y="176">bot con IA en Telegram</text>
+    </g>
+  </g>
+</svg>
